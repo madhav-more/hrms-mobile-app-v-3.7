@@ -6,7 +6,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 
 // http://13.204.228.252/Api_hrms
-
+// live and local api
 
 // const API_BASE_URL = 'http://13.204.228.252/Api_hrms/api';
 
